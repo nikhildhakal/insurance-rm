@@ -1,0 +1,474 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  height: -webkit-fill-available;
+}
+
+body {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+  overflow-y: auto;
+}
+
+/* Shared specimen watermark for every policy schedule template. */
+.watermarked-schedule {
+  position: relative;
+  isolation: isolate;
+}
+
+.watermarked-schedule::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 0;
+  color: #555;
+  content: 'SPECIMEN COPY';
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  opacity: 0.15;
+  pointer-events: none;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  white-space: nowrap;
+}
+
+.watermarked-schedule > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Move sonner close button to top-right */
+[data-sonner-toaster] [data-close-button] {
+  left: auto !important;
+  right: -6px !important;
+  top: -6px !important;
+}
+
+@utility list-alpha-paren {
+  list-style: none;
+  counter-reset: alpha-counter;
+
+  & li {
+    counter-increment: alpha-counter;
+
+    &::before {
+      content: counter(alpha-counter, lower-alpha) ') ';
+    }
+  }
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'Aptos';
+  src: url('/fonts/Aptos.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Aptos';
+  src: url('/fonts/Aptos-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* ─── Report Document ─────────────────────────────────────────────────────── */
+
+/* Scoped styles take preference: flex layout + padding over margin-top only */
+.report-document {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dark .report-document {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.9)), #020617;
+}
+
+/* ─── Check Report Mode ───────────────────────────────────────────────────── */
+
+/* Merged: main.css (margin-top, background) + scoped (padding-bottom) */
+.check-report-mode {
+  margin-top: 0;
+  background: #ffffff;
+  padding-bottom: 24px;
+}
+
+.check-report-mode .report-page {
+  width: 100% !important;
+  min-height: unset !important;
+  margin: 0 0 0 0 !important;
+  max-width: 100% !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+/* ─── Report Page ─────────────────────────────────────────────────────────── */
+
+.report-page {
+  font-family: 'Aptos', Arial, sans-serif !important;
+  width: min(210mm, calc(100vw - 40px));
+  min-height: 297mm;
+  margin: 0 0 20px;
+  box-sizing: border-box;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* Identical in both — kept once */
+.report-page:not(.report-cover) {
+  padding: 14mm 14mm 16mm;
+}
+
+.report-page.full-width {
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.report-annex-page {
+  display: flex;
+  flex-direction: column;
+  gap: 8mm;
+  width: 210mm;
+  min-height: 297mm;
+  height: 297mm;
+  max-height: 297mm;
+  padding: 14mm 14mm 16mm;
+  /* ← add padding here, remove from report-page:not(.report-cover) override */
+  box-sizing: border-box;
+}
+
+.annex-item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1;
+  /* ← let flex distribute height equally */
+  min-height: 0;
+  gap: 3mm;
+  margin: 0;
+}
+
+.annex-image-frame {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.annex-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.report-annex-page-single .annex-item {
+  flex: 0 0 auto;
+  /* ← single image: don't stretch */
+}
+
+.report-annex-page-single {
+  justify-content: flex-start;
+}
+
+.report-annex-page .annex-image {
+  display: block;
+}
+
+/* ─── Report Cover ────────────────────────────────────────────────────────── */
+
+.report-cover {
+  position: relative;
+  border: 2px solid #333;
+  margin: 10px;
+  box-sizing: border-box;
+  padding: 0 0 100px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.report-cover-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  min-height: calc(297mm - 110px);
+  padding: 30px 20px 110px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  box-sizing: border-box;
+}
+
+/* Separator spacer */
+.cover-spacer {
+  flex-grow: 1;
+  min-height: 17px;
+}
+
+/* Title block: FINAL SURVEY REPORT / OF / VEHICLE LOSS */
+.cover-title-block {
+  text-align: center;
+}
+
+.cover-title-main {
+  font-size: 26px;
+  font-family: Garamond, Georgia, 'Times New Roman', serif;
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cover-title-of {
+  font-size: 19px;
+  display: block;
+  margin: 6px 0;
+}
+
+/* PRIVATE & CONFIDENTIAL */
+.cover-confidential {
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  font-family: Garamond, Georgia, 'Times New Roman', serif;
+  margin: 0;
+}
+
+.cover-amp {
+  font-size: 19px;
+}
+
+/* Section info blocks */
+.cover-info-block {
+  width: 100%;
+  text-align: center;
+}
+
+.cover-section-label {
+  font-family: Aptos, Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.cover-section-value {
+  font-weight: 500;
+  font-size: 18px;
+  margin: 0.4em 0;
+  line-height: 1.6;
+}
+
+/* Date centered at bottom */
+.cover-date {
+  text-align: center;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Logo absolute bottom-right */
+.report-cover-brand {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+}
+
+.report-cover-logo {
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.report-cover-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 2px solid #1d4ed8;
+  color: #1d4ed8;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* ─── Cover Page (legacy utilities) ──────────────────────────────────────── */
+
+.cover-content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  text-align: center;
+  width: 100%;
+}
+
+.cover-title {
+  color: #1f2937;
+  text-transform: uppercase;
+}
+
+.cover-title h1,
+.cover-title h2 {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  line-height: 1.35;
+}
+
+.cover-title p {
+  color: #4b5563;
+  font-size: 18px;
+  font-style: italic;
+  margin: 18px 0;
+}
+
+.confidential-text {
+  color: #6b7280;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cover-fields {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 560px;
+  width: 100%;
+}
+
+.page-title {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-bottom: 32px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ─── Responsive ──────────────────────────────────────────────────────────── */
+
+
+/* Scoped only — added from scoped styles */
+@media (max-width: 640px) {
+  .report-page {
+    width: min(210mm, calc(100vw - 24px));
+  }
+
+  .report-document {
+    width: 100%;
+    padding: 12px 8px 20px;
+  }
+
+  .report-page:not(.report-cover) {
+    padding: 10px;
+  }
+
+  .report-cover {
+    padding: 0 0 80px 0;
+    margin: 6px;
+  }
+
+  .report-cover-brand {
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .cover-title-main {
+    font-size: 20px;
+  }
+
+  .cover-confidential {
+    font-size: 13px;
+  }
+
+  .cover-section-value {
+    font-size: 15px;
+  }
+
+  .report-action-btn {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 9999px;
+  }
+
+  .report-action-label {
+    display: none;
+  }
+
+  .report-action-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .table-section {
+    overflow-x: auto;
+  }
+
+  .table-left,
+  .table-right {
+    overflow-x: auto;
+  }
+
+  .flex.justify-around.gap-2 {
+    flex-direction: column;
+  }
+
+  .report-table {
+    font-size: 11px;
+  }
+}
+
+/* ─── Print ───────────────────────────────────────────────────────────────── */
+
+@media print {
+  .report-document {
+    background: #ffffff;
+    padding: 0;
+  }
+
+  .report-page {
+    margin: 0;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .report-annex-item {
+    margin: 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

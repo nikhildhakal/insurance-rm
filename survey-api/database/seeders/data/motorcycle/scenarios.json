@@ -1,0 +1,57 @@
+{
+  "axes": {
+    "ownership": {
+      "government": {
+        "government_type": "government",
+        "customer": { "c_name": "District Administration Office, Kaski", "name_np": "जिल्ला प्रशासन कार्यालय, कास्की", "c_address": "Pokhara-8, Kaski", "address_np": "पोखरा-८, कास्की", "c_phone": "9856000001", "occupation_np": "सरकारी कार्यालय" },
+        "registration": "Ga 1 Pa 1024"
+      },
+      "non_government": {
+        "government_type": "non_government",
+        "customer": { "c_name": "Sita Paudel", "name_np": "सीता पौडेल", "c_address": "Kathmandu-15, Bagmati", "address_np": "काठमाडौं-१५, बागमती", "c_phone": "9841000002", "occupation_np": "व्यापार" },
+        "registration": "BA 98 PA 4521"
+      }
+    },
+    "cover": { "comprehensive": "Comprehensive", "third_party": "Third Party" },
+    "term": {
+      "annual": { "calculation_type": "annual", "from": "2026-01-01", "to": "2027-01-01" },
+      "short_period": { "calculation_type": "short_period", "from": "2026-01-01", "to": "2026-04-01" },
+      "pro_rata": { "calculation_type": "pro_rata", "from": "2026-01-01", "to": "2026-04-01" }
+    }
+  },
+  "boundaries": {
+    "short_period_364": { "calculation_type": "short_period", "from": "2026-01-01", "to": "2026-12-31" },
+    "pro_rata_364": { "calculation_type": "pro_rata", "from": "2026-01-01", "to": "2026-12-31" },
+    "short_period_30": { "calculation_type": "short_period", "from": "2026-01-01", "to": "2026-01-31" }
+  },
+  "class_information": {
+    "type_of_vehicle": "Motorcycle (मोटर साइकल)",
+    "manufacturing_company": "Bajaj",
+    "vehicle_model": "Pulsar 160 NS",
+    "year_of_manufacture": "2019",
+    "registration_date": "2075-09-10",
+    "vehicle_age": 7,
+    "chasis_no": "MD2A92CY5KCA12345",
+    "engine_no": "JEYCKA54321",
+    "cubic_capacity_cc": 160,
+    "total_number_of_seats": 2,
+    "declared_price_excluding_others_goods": 280000,
+    "declared_value_of_others_property": 5000,
+    "details_of_others_goods_and_materials": "Side box and crash guard",
+    "sum_insured": 285000,
+    "include_towing_charge": "No",
+    "no_claim_year": "2",
+    "rsd_terrorism_cover": "Yes",
+    "voluntary_excess": "1000",
+    "compulsory_excess": "500"
+  },
+  "policy_information": {
+    "proposal_date": "2026-01-01",
+    "issue_date_ad": "2026-01-01",
+    "risk_start_time": "10:15",
+    "branch_name_np": "प्रधान कार्यालय",
+    "type_of_insurance": "direct"
+  },
+  "receipt": { "receipt_no": "RCPT-0001", "collection_date": "2026-01-01", "collected_at": "2026-01-01T10:15:00+05:45" },
+  "endorsement": { "added_accessories_value": 20000, "refund_accessories_value": 5000 }
+}

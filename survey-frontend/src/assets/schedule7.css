@@ -1,0 +1,114 @@
+.text-right {
+    text-align: right !important;
+}
+
+.block {
+    margin-top: 2.5mm;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.block h2 {
+    display: inline-block;
+    padding-bottom: 0.5mm;
+    border-bottom: 1px solid #111;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-top: 1.2mm;
+}
+
+.detail-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.detail-table thead {
+    display: table-header-group;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+.detail-table td,
+.detail-table th {
+    border: 1px solid #222;
+    padding: 0.7mm 1.2mm;
+    vertical-align: top;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+.detail-table td {
+    font-weight: 500;
+}
+
+.basic-table .sn-cell,
+.house-table .sn-cell,
+.intro-table .sn-cell {
+    width: 12mm;
+    text-align: center;
+    font-weight: 600;
+}
+
+.basic-table .label-cell,
+.house-table .label-cell,
+.intro-table .label-cell {
+    width: 36mm;
+    font-weight: 600;
+}
+
+.basic-table .value-cell,
+.house-table .value-cell,
+.intro-table .value-cell {
+    min-height: 7.5mm;
+    font-weight: 400;
+}
+
+/* Value columns hold the policy and previous policy numbers: widened from the S.N. columns. */
+.basic-table tr td:nth-child(3),
+.basic-table tr td:nth-child(6) {
+    width: 39mm;
+}
+
+.basic-table tr td:nth-child(2),
+.basic-table tr td:nth-child(5) {
+    width: 35mm;
+}
+
+.basic-table tr td:nth-child(1),
+.basic-table tr td:nth-child(4) {
+    width: 7mm;
+}
+
+/* Headings and <strong> are bold (700) by default. */
+.detail-table th,
+.schedule-footer strong {
+    font-weight: 600;
+}
+
+@media print {
+
+    .detail-table,
+    .detail-table td,
+    .detail-table th {
+        font-size: 12px !important;
+        line-height: 1.35;
+    }
+
+    .detail-table tr {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    .block {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+}

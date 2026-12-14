@@ -1,0 +1,5 @@
+{"ts":"2026-05-18T13:05:28.187Z","session":"20260518-130528","kind":"server_start","data":{"port":5500,"host":"0.0.0.0","root":"/mnt/nvme0n1p5/office-projects/survey","https":false,"live_reload":true}}
+{"ts":"2026-05-18T13:05:32.131Z","session":"20260518-130528","kind":"http_request","data":{"method":"GET","path":"/","status":200,"duration_ms":0}}
+{"ts":"2026-05-18T13:05:32.218Z","session":"20260518-130528","kind":"ws_connect","data":{"client_id":"c0","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1597,735]}}
+{"ts":"2026-05-18T13:05:33.341Z","session":"20260518-130528","kind":"ws_connect","data":{"client_id":"c1","url":"http://localhost:5500/","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","viewport":[1597,735]}}
+{"ts":"2026-05-18T13:05:33.722Z","session":"20260518-130528","kind":"ws_disconnect","data":{"client_id":"c0"}}

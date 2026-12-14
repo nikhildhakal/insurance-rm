@@ -1,0 +1,784 @@
+[
+    {
+        "type": null,
+        "label": "Type of Insurance",
+        "value": "motorcycle_insurance_type",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 1,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Government/Non Government",
+        "value": "government_type",
+        "hidden": true,
+        "control": "select",
+        "numeric": false,
+        "options": [
+            {
+                "label": "Government",
+                "value": "government"
+            },
+            {
+                "label": "Non Government",
+                "value": "non_government"
+            }
+        ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 2,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Vehicle Registration No.",
+        "value": "vehicle_registration_no",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 3,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Type of Vehicle",
+        "value": "type_of_vehicle",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 4,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Manufacturing Company",
+        "value": "manufacturing_company",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 5,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Vehicle Model",
+        "value": "vehicle_model",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 6,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Year of Manufacture",
+        "value": "year_of_manufacture",
+        "hidden": true,
+        "control": "template",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 7,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Registration Date",
+        "value": "registration_date",
+        "hidden": true,
+        "control": "nepaliDate",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 8,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Age of Vehicle",
+        "value": "vehicle_age",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": true,
+        "readonly": true,
+        "is_custom": false,
+        "sort_order": 9,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Chasis No.",
+        "value": "chasis_no",
+        "hidden": true,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 10,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Engine No.",
+        "value": "engine_no",
+        "hidden": true,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 11,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Cubic Capacity (CC)",
+        "value": "cubic_capacity_cc",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 12,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Total Number of Seats",
+        "value": "total_number_of_seats",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 13,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "No Claim Year",
+        "value": "no_claim_year",
+        "hidden": true,
+        "control": "template",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 14,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Include Towing Charge?",
+        "value": "include_towing_charge",
+        "hidden": true,
+        "control": "template",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 15,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Declared Price Excluding Others Goods",
+        "value": "declared_price_excluding_others_goods",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 16,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Declared Value of Others Property",
+        "value": "declared_value_of_others_property",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 17,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Details of Others Goods and Materials",
+        "value": "details_of_others_goods_and_materials",
+        "hidden": true,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 18,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Total Declared Value (Sum Insured)",
+        "value": "sum_insured",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": true,
+        "is_custom": false,
+        "sort_order": 19,
+        "derivedFrom": [
+            "declared_price_excluding_others_goods",
+            "declared_value_of_others_property"
+        ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Voluntary Excess",
+        "value": "voluntary_excess",
+        "hidden": true,
+        "control": "template",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 20,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Compulsory Excess",
+        "value": "compulsory_excess",
+        "hidden": true,
+        "control": "template",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 21,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Ownership Transfer Charge",
+        "value": "ownership_transfer_charge",
+        "hidden": true,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 22,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "RSD/Terrorism cover (Y/N)",
+        "value": "rsd_terrorism_cover",
+        "hidden": true,
+        "control": "select",
+        "numeric": false,
+        "options": [
+            {
+                "label": "Yes",
+                "value": "Yes"
+            },
+            {
+                "label": "No",
+                "value": "No"
+            }
+        ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": false,
+        "sort_order": 23,
+        "derivedFrom": [ ],
+        "defaultValue": "No"
+    },
+    {
+        "type": null,
+        "label": "Location of Property",
+        "value": "location_of_property_1786947756929",
+        "hidden": false,
+        "control": "address",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 24,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Nature of Risk / Description of Property",
+        "value": "nature_of_risk_description_of_property_1786955878836",
+        "hidden": false,
+        "control": "dynamic",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 26,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "type of construction",
+        "value": "type_of_construction_1786955895516",
+        "hidden": false,
+        "control": "select",
+        "numeric": false,
+        "options": [
+            {
+                "label": "Building (Residental And Others) (भवन (आवासीय वा अन्य))",
+                "value": "Building (Residental And Others) (भवन (आवासीय वा अन्य))"
+            },
+            {
+                "label": "Business, Trade and Shop (ब्यापार, ब्यवसाय, पसल)",
+                "value": "Business, Trade and Shop (ब्यापार, ब्यवसाय, पसल)"
+            },
+            {
+                "label": "Industry (उद्योग)",
+                "value": "Industry (उद्योग)"
+            },
+            {
+                "label": "Property Beyond Industrial Premises\t उद्योग परिसर बाहिर रहेका सम्पत्ति",
+                "value": "Property Beyond Industrial Premises\t उद्योग परिसर बाहिर रहेका सम्पत्ति"
+            },
+            {
+                "label": "Goods in Godown Beyond Industrial Premises (उद्योग परिसर भन्दा बाहिर गरिएको भण्डारण)",
+                "value": "Goods in Godown Beyond Industrial Premises (उद्योग परिसर भन्दा बाहिर गरिएको भण्डारण)"
+            },
+            {
+                "label": "Others\t(अन्य)",
+                "value": "Others\t(अन्य)"
+            }
+        ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 27,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "text",
+        "label": "Nature of the location of the insured property",
+        "value": "nature_of_the_location_of_the_insured_property_1786955907221",
+        "hidden": false,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 28,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "text",
+        "label": "Nature of the insured property",
+        "value": "nature_of_the_insured_property_1786955917747",
+        "hidden": false,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 29,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "text",
+        "label": "Description of the building",
+        "value": "description_of_the_building_1786955926356",
+        "hidden": false,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 30,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Number of floors in the building",
+        "value": "number_of_floors_in_the_building_1786955930387",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 31,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "text",
+        "label": "Name of the property owner",
+        "value": "name_of_the_property_owner_1786955943468",
+        "hidden": false,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 32,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Mode of occupancy",
+        "value": "mode_of_occupancy_1786955957491",
+        "hidden": false,
+        "control": "select",
+        "numeric": false,
+        "options": [
+            {
+                "label": "Residential",
+                "value": "Residential"
+            },
+            {
+                "label": "Commercial",
+                "value": "Commercial"
+            },
+            {
+                "label": "Industrial",
+                "value": "Industrial"
+            },
+            {
+                "label": "Warehouse",
+                "value": "Warehouse"
+            },
+            {
+                "label": "Office",
+                "value": "Office"
+            },
+            {
+                "label": "Hotel",
+                "value": "Hotel"
+            },
+            {
+                "label": "Hospital",
+                "value": "Hospital"
+            },
+            {
+                "label": "School",
+                "value": "School"
+            },
+            {
+                "label": "Restaurant",
+                "value": "Restaurant"
+            },
+            {
+                "label": "Retail Shop",
+                "value": "Retail Shop"
+            },
+            {
+                "label": "Mixed-Use",
+                "value": "Mixed-Use"
+            }
+        ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 33,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": null,
+        "label": "Premises",
+        "value": "premises_1786955969989",
+        "hidden": false,
+        "control": "select",
+        "numeric": false,
+        "options": [
+            {
+                "label": "House",
+                "value": "House"
+            },
+            {
+                "label": "Apartment",
+                "value": "Apartment"
+            },
+            {
+                "label": "Office Building",
+                "value": "Office Building"
+            },
+            {
+                "label": "Commercial Building",
+                "value": "Commercial Building"
+            },
+            {
+                "label": "Factory",
+                "value": "Factory"
+            },
+            {
+                "label": "Warehouse",
+                "value": "Warehouse"
+            },
+            {
+                "label": "Shop",
+                "value": "Shop"
+            },
+            {
+                "label": "Hotel",
+                "value": "Hotel"
+            },
+            {
+                "label": "Hospital",
+                "value": "Hospital"
+            },
+            {
+                "label": "School",
+                "value": "School"
+            },
+            {
+                "label": "Restaurant",
+                "value": "Restaurant"
+            },
+            {
+                "label": "Shopping Mall",
+                "value": "Shopping Mall"
+            },
+            {
+                "label": "Industrial Complex",
+                "value": "Industrial Complex"
+            },
+            {
+                "label": "Mixed-Use Building",
+                "value": "Mixed-Use Building"
+            },
+            {
+                "label": "Vacant Building",
+                "value": "Vacant Building"
+            }
+        ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 34,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Building and building under construction",
+        "value": "building_and_building_under_construction_1786955982154",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 35,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Machinery and equipment",
+        "value": "machinery_and_equipment_1786955988986",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 36,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Furniture, fixtures, and fittings",
+        "value": "furniture_fixtures_and_fittings_1786955999539",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 37,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Cash, gold/silver jewelry, and precious stones",
+        "value": "cash_gold_silver_jewelry_and_precious_stones_1786956006122",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 38,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Maps, molds, manuscripts, paintings, artistic objects, and rare items",
+        "value": "maps_molds_manuscripts_paintings_artistic_objects_and_rare_items_1786956012946",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 39,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Other goods/items",
+        "value": "other_goods_items_1786956020274",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 40,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "number",
+        "label": "Total Sum Insured",
+        "value": "total_sum_insured_1786956039970",
+        "hidden": false,
+        "control": "input",
+        "numeric": true,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 41,
+        "derivedFrom": [ ],
+        "defaultValue": "@building_and_building_under_construction_1786955982154 +@machinery_and_equipment_1786955988986 +@furniture_fixtures_and_fittings_1786955999539 +@cash_gold_silver_jewelry_and_precious_stones_1786956006122 +@other_goods_items_1786956020274 +@maps_molds_manuscripts_paintings_artistic_objects_and_rare_items_1786956012946"
+    },
+    {
+        "type": null,
+        "label": "New Field",
+        "value": "new_field_1787729788006",
+        "hidden": true,
+        "control": "dynamic",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 42,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    },
+    {
+        "type": "text",
+        "label": "wad",
+        "value": "wad_1787729883262",
+        "hidden": true,
+        "control": "input",
+        "numeric": false,
+        "options": [ ],
+        "disabled": false,
+        "readonly": false,
+        "is_custom": true,
+        "sort_order": 43,
+        "derivedFrom": [ ],
+        "defaultValue": null
+    }
+]

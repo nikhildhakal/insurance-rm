@@ -1,0 +1,253 @@
+{
+    "agency": null,
+    "by_cash": null,
+    "care_of": null,
+    "drivers": null,
+    "hs_code": null,
+    "name_np": "Sushma Basnet",
+    "remarks": null,
+    "phone_no": "9896734201",
+    "by_cheque": null,
+    "chasis_no": null,
+    "cheque_no": null,
+    "client_id": 68,
+    "engine_no": null,
+    "rate_code": null,
+    "risk_code": null,
+    "issue_date": null,
+    "occupation": "",
+    "owner_name": null,
+    "passengers": null,
+    "product_id": 63,
+    "properties": [
+        {
+            "order": 1,
+            "nature_of_risk_1788763999413": {
+                "risk_nature_id": "1",
+                "property_rate_id": "1"
+            },
+            "total_sum_insured_1788764188869": 100000,
+            "nature_of_risk_1788763999413_rate": "1.50",
+            "location_of_property_1788763966990": {
+                "tole": null,
+                "ward_no": "5",
+                "house_no": null,
+                "district_id": "3",
+                "province_id": "1",
+                "local_level_id": "18"
+            },
+            "type_of_construction_1788764010445": "Building (Residental And Others)\t भवन (आवासीय वा अन्य)",
+            "properties_within_the_building_premises_1788764161798": [
+                {
+                    "properties_1788764168962": "Premises",
+                    "sum_insured_1788764188869": "100000",
+                    "mode_of_occupancy_1788764187219": "परीसर"
+                },
+                {
+                    "properties_1788764168962": "Building and building under construction",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Machinery and equipment",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Raw materials",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Work-in-progress",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Finished goods",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Semi-finished goods",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Furniture, fixtures, and fittings",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Cash, gold/silver jewelry, and precious stones",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Maps, molds, manuscripts, paintings, artistic objects, and rare items",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Other goods/items",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                }
+            ]
+        },
+        {
+            "order": 2,
+            "nature_of_risk_1788763999413": {
+                "risk_nature_id": "2",
+                "property_rate_id": "13"
+            },
+            "total_sum_insured_1788764188869": 200000,
+            "nature_of_risk_1788763999413_rate": "2.00",
+            "location_of_property_1788763966990": {
+                "tole": null,
+                "ward_no": "11",
+                "house_no": null,
+                "district_id": "3",
+                "province_id": "1",
+                "local_level_id": "18"
+            },
+            "type_of_construction_1788764010445": "Building (Residental And Others)\t भवन (आवासीय वा अन्य)",
+            "properties_within_the_building_premises_1788764161798": [
+                {
+                    "properties_1788764168962": "Premises",
+                    "sum_insured_1788764188869": "100000",
+                    "mode_of_occupancy_1788764187219": "परीसर"
+                },
+                {
+                    "properties_1788764168962": "Building and building under construction",
+                    "sum_insured_1788764188869": "100000",
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Machinery and equipment",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Raw materials",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Work-in-progress",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Finished goods",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Semi-finished goods",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Furniture, fixtures, and fittings",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Cash, gold/silver jewelry, and precious stones",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Maps, molds, manuscripts, paintings, artistic objects, and rare items",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                },
+                {
+                    "properties_1788764168962": "Other goods/items",
+                    "sum_insured_1788764188869": null,
+                    "mode_of_occupancy_1788764187219": null
+                }
+            ]
+        }
+    ],
+    "branch_code": null,
+    "cheque_bank": null,
+    "floor_count": null,
+    "footer_text": "निर्मित, ...................",
+    "insured_pan": null,
+    "insurer_pan": null,
+    "issue_place": null,
+    "sum_insured": null,
+    "bank_finance": null,
+    "guarantee_no": null,
+    "insured_code": null,
+    "covered_risks": null,
+    "customer_code": null,
+    "department_id": 2,
+    "mobile_number": "9896734201",
+    "no_claim_year": null,
+    "policy_number": null,
+    "proposal_date": null,
+    "proposer_name": null,
+    "trailer_value": null,
+    "vehicle_model": null,
+    "guarantee_bank": null,
+    "invoice_number": null,
+    "government_type": null,
+    "risk_start_date": null,
+    "risk_start_time": null,
+    "type_of_vehicle": null,
+    "agent_license_no": null,
+    "conductor_helper": null,
+    "policy_period_to": null,
+    "tax_bill_no_date": null,
+    "voluntary_excess": null,
+    "compulsory_excess": null,
+    "cubic_capacity_cc": null,
+    "registration_date": null,
+    "type_of_insurance": null,
+    "policy_period_from": null,
+    "development_officer": null,
+    "rsd_terrorism_cover": "No",
+    "year_of_manufacture": null,
+    "agent_marketing_code": null,
+    "bank_finance_address": null,
+    "number_of_properties": 2,
+    "permanent_address_np": "Hetauda-9, Makwanpur",
+    "receipt_no_date_time": null,
+    "registration_date_ad": null,
+    "agent_registration_no": null,
+    "include_towing_charge": "No",
+    "manufacturing_company": null,
+    "total_number_of_seats": null,
+    "previous_policy_number": null,
+    "insurance_agent_details": null,
+    "vehicle_registration_no": null,
+    "properties_1788764168962": null,
+    "motorcycle_insurance_type": null,
+    "ownership_transfer_charge": null,
+    "sum_insured_1788764188869": null,
+    "associated_institution_name": null,
+    "beneficiary_institution_name": null,
+    "nature_of_risk_1788763999413": {
+        "risk_nature_id": null,
+        "property_rate_id": null
+    },
+    "used_only_for_private_purposes": "No",
+    "mode_of_occupancy_1788764187219": null,
+    "total_sum_insured_1788764188869": 300000,
+    "declared_value_of_others_property": null,
+    "nature_of_risk_1788763999413_rate": null,
+    "location_of_property_1788763966990": null,
+    "type_of_construction_1788764010445": null,
+    "declared_price_excluding_others_goods": null,
+    "details_of_others_goods_and_materials": null,
+    "properties_within_the_building_premises_1788764161798": [
+        {
+            "properties_1788764168962": null,
+            "sum_insured_1788764188869": null,
+            "mode_of_occupancy_1788764187219": null
+        }
+    ]
+}

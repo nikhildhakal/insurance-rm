@@ -1,0 +1,36 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Survey API",
+        "description": "Survey API Documentation",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "http://localhost:8000/api",
+            "description": "Local server"
+        }
+    ],
+    "paths": {
+        "/api/districts": {
+            "get": {
+                "tags": [
+                    "Location"
+                ],
+                "summary": "Get districts",
+                "operationId": "093067ee2b9d0700b6cd9ccba3a590d4",
+                "responses": {
+                    "200": {
+                        "description": "District list"
+                    }
+                }
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Location",
+            "description": "Location"
+        }
+    ]
+}

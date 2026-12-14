@@ -1,0 +1,322 @@
+/* Page size and margins are the same on screen and in print, so the preview
+   matches the downloaded PDF. */
+.marine-schedule {
+    --rule: #1f1f1f;
+    page: marine;
+    width: 210mm;
+    margin: 0 auto;
+    box-sizing: border-box;
+    color: #111;
+    background: #fff;
+    font-family: Inter, Roboto, sans-serif;
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 7mm 10mm;
+}
+
+@page marine {
+    size: A4 portrait;
+    margin: 0;
+}
+
+.schedule-header {
+    position: relative;
+    text-align: center;
+}
+
+.schedule-header h1 {
+    margin: 0 0 7px;
+    font-size: 21px;
+}
+
+.company-details {
+    text-align: center;
+}
+
+.company-details p,
+.schedule-introduction p {
+    margin: 0 0 3px;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    padding-left: 10%;
+}
+
+.schedule-introduction {
+    margin-top: 8px;
+    font-size: 11px;
+    text-align: left;
+}
+
+.schedule-caption {
+    margin: 7px 0 8px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ruled-section {
+    border: 2px solid var(--rule);
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.schedule-main-column {
+    border-right: 1px solid var(--rule);
+}
+
+.two-field-row,
+.reference-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.ruled-bottom {
+    border-bottom: 1px solid #313030;
+}
+
+.no-top-border {
+    border-top: 0px !important;
+}
+
+.form-field {
+    display: flex;
+    min-height: 21px;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 3px 5px 1px;
+    box-sizing: border-box;
+}
+
+.form-field.is-multiline {
+    min-height: 73px;
+}
+
+.form-field.is-bold,
+.premium-field.is-bold {
+    font-weight: 600;
+}
+
+.has-border-bottom {
+    border-bottom: 1px solid #313030;
+    padding-top: 5px;
+}
+
+.field-label {
+    flex: 0 0 auto;
+}
+
+.field-space {
+    flex: 1;
+    min-width: 20px;
+    min-height: 15px;
+    border-bottom: 1px solid #999;
+}
+
+.field-suffix {
+    flex: 0 0 27px;
+    text-align: left;
+}
+
+.insured-value-panel .form-field,
+.total-panel .form-field {
+    gap: 8px;
+}
+
+.insured-value-panel .form-field .field-label,
+.total-panel .field-label {
+    flex: 0 0 112px;
+}
+
+.insured-value-panel .field-suffix,
+.total-panel .field-suffix {
+    order: 2;
+    flex: 0 0 36px;
+}
+
+.insured-value-panel .field-space,
+.total-panel .field-space {
+    order: 3;
+}
+
+.insured-value-panel .field-value,
+.total-panel .field-value {
+    order: 4;
+    min-width: 35px;
+}
+
+.insured-value-panel .form-field,
+.total-panel .form-field {
+    gap: 8px;
+}
+
+.insured-value-panel .form-field .field-label,
+.total-panel .field-label {
+    flex: 0 0 112px;
+}
+
+.insured-value-panel .field-suffix,
+.total-panel .field-suffix {
+    order: 2;
+    flex: 0 0 36px;
+}
+
+.insured-value-panel .field-space,
+.total-panel .field-space {
+    order: 3;
+}
+
+.insured-value-panel .field-value,
+.total-panel .field-value {
+    order: 4;
+    min-width: 35px;
+}
+
+.assured-panel,
+.reference-panel {
+    height: 105px;
+    min-height: 130px;
+}
+
+.assured-panel .form-field:first-child {
+    min-height: 25px;
+}
+
+.insured-value-panel,
+.total-panel {
+    line-height: 21.25px;
+}
+
+.insured-value-panel .form-field,
+.total-panel .form-field {
+    min-height: 20px;
+}
+
+.words-panel {
+    min-height: 68px;
+}
+
+.questionnaire-panel .form-field,
+.reference-panel .form-field {
+    min-height: 23.5px;
+}
+
+.reference-panel {
+    min-height: 76px;
+    padding-top: 50px;
+}
+
+.premium-panel {
+    padding: 5px 0px;
+}
+
+.premium-panel-inner {
+    padding: 0px 0.5em;
+}
+
+.premium-heading,
+.premium-field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 26% 27%;
+    gap: 7px;
+    min-height: 21px;
+    align-items: end;
+    padding-left: 5px;
+}
+
+.premium-heading {
+    font-weight: 700;
+}
+
+.premium-heading>span:not(:first-child) {
+    border-bottom: 1px solid #999;
+    min-height: 17px;
+}
+
+.premium-field.has-border-bottom .premium-space {
+    border-bottom: 1px solid #999;
+    min-height: 17px;
+}
+
+.authorization-panel {
+    min-height: 74px;
+}
+
+.continuation-section {
+    font-size: 12px;
+    border-top: 0px;
+}
+
+.subject-panel .form-field:first-child {
+    min-height: 68px;
+}
+
+.subject-panel .form-field:last-child {
+    min-height: 70px;
+}
+
+.voyage-panel .form-field {
+    min-height: 20px;
+    padding-top: 2px;
+    padding-bottom: 1px;
+}
+
+.clauses-panel {
+    padding: 4px 5px 3px;
+}
+
+.panel-label,
+.claim-panel p,
+.closing-statement {
+    margin: 0;
+}
+
+.clause-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 2px;
+}
+
+.clause-list p {
+    margin: 0 0 2px;
+}
+
+.warranty-panel .form-field:first-child {
+    min-height: 24px;
+}
+
+.claim-panel {
+    padding: 4px 5px 2px;
+}
+
+.claim-panel .form-field {
+    min-height: 21px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.closing-statement {
+    padding: 4px 5px 3px;
+}
+
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 0;
+    }
+
+    .marine-schedule {
+        break-inside: avoid;
+        -webkit-box-decoration-break: clone;
+        box-decoration-break: clone;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

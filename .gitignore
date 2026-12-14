@@ -1,0 +1,71 @@
+# Laravel
+survey-api/.env
+survey-api/.env.*
+!survey-api/.env.example
+survey-api/vendor/
+survey-api/storage/logs/*
+survey-api/storage/framework/cache/*
+survey-api/storage/framework/sessions/*
+survey-api/storage/framework/views/*
+survey-api/bootstrap/cache/*
+
+# Vue
+survey-frontend/.env
+survey-frontend/.env.*
+!survey-frontend/.env.example
+!survey-frontend/.env.production
+survey-frontend/node_modules/
+survey-frontend/dist/
+
+# Capacitor (auto-generated)
+survey-frontend/android/.gradle/
+survey-frontend/android/build/
+survey-frontend/android/app/build/
+survey-frontend/android/local.properties
+survey-frontend/android/.idea/
+survey-frontend/android/*.iml
+survey-frontend/android/.externalNativeBuild/
+survey-frontend/android/.cxx/
+survey-frontend/android/app/src/main/assets/public/
+survey-frontend/android/app/src/main/assets/capacitor.config.json
+survey-frontend/android/app/src/main/assets/capacitor.plugins.json
+survey-frontend/android/app/src/main/res/xml/config.xml
+survey-frontend/ios/
+
+# OS
+.DS_Store
+Thumbs.db
+dev.sh
+deploy.sh
+staging-deploy.sh
+bundle.sh
+installapp.sh
+prabhu_deploy.sh
+deploy_dev_v2.sh
+
+CLAUDE.md
+.env
+.env.*.php
+.env.backup
+.env.production.backup
+# CodeTree cache
+.codetree/
+
+.mcp.json
+.codetreerc.json
+.claude/settings.json
+ARCHITECTURE.md
+
+# Local/test artifacts & junk
+survey-frontend/auth.json
+survey-frontend/test-report*.md
+survey-frontend/appinput-*.txt
+survey-frontend/debug-*.png
+survey-frontend/playwright-report/
+survey-frontend/test-results/
+survey-api/tokenable
+*.bak
+get-docker.sh
+
+# Claude Code local skills (not needed in production)
+.claude/skills/

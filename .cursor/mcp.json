@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "codetree": {
+      "command": "node",
+      "args": [
+        "/home/heisenberg/.vscode/extensions/rishuni30.codetree-claude-1.8.8/bundled-codetree/dist/server/mcp-server.js"
+      ],
+      "cwd": "/mnt/nvme0n1p5/office-projects/survey",
+      "env": {
+        "CODETREE_PROJECT_ROOT": "/mnt/nvme0n1p5/office-projects/survey"
+      }
+    }
+  }
+}
